@@ -13,7 +13,13 @@ func main() {
 		fmt.Println("Tuesday")
 	case 3:
 		fmt.Println("Wednesday")
+	case 4:
+		fmt.Println("Thrusday")
+	case 5:
+		fmt.Prinltln("Friday")
+	case 6:
+		fmt.Println("Saturday")
 	default:
-		fmt.Println("Unknown day")
+		fmt.Println("Sunday")
 	}
 }
